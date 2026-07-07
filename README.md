@@ -282,3 +282,5 @@ The end-to-end acceptance criteria (off-path, happy path, gate feedback loop, ve
 Contributions are welcome — especially English runner messages, additional agent presets and gate recipes for common stacks. Please read [CONTRIBUTING.md](CONTRIBUTING.md) (includes the demo-as-test-suite workflow and Windows encoding rules).
 
 Licensed under the [MIT License](LICENSE).
+
+[Vincency Digital Agency](https://vincency.com)
